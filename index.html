@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Рабочий чек-лист контроля рекламы РСЛ-массажа после запуска.">
+  <meta name="theme-color" content="#fff8f2">
+  <title>Контроль рекламы РСЛ — AFT Luxe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Prata&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Наверх">
+      <img src="assets/rsl-logo.png" alt="Логотип РСЛ-массажа">
+      <span>AFT LUXE</span>
+    </a>
+    <nav aria-label="Навигация по странице">
+      <a href="#plan">План</a>
+      <a href="#metrics">Метрики</a>
+      <a href="#diagnostics">Диагностика</a>
+    </nav>
+    <a class="button button-small" href="https://yandex.ru/support/business-priority/ru/manage/ad-statistics" target="_blank" rel="noopener">Справка Яндекса ↗</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Реклама РСЛ · Серпуховская</p>
+        <h1>Контроль рекламы<br><em>после запуска</em></h1>
+        <p class="hero-lead">Пошаговый план на первые 14 дней — от проверки ссылок до расчёта стоимости реального клиента.</p>
+        <div class="hero-actions">
+          <a class="button" href="#plan">Начать проверку ↓</a>
+          <button class="text-button" id="reset-progress" type="button">Сбросить отметки</button>
+        </div>
+        <div class="hero-note">
+          <span class="pulse"></span>
+          <div><strong>Дайте рекламе накопить данные</strong><small>Первые решения — через 7–14 дней, а не через несколько часов.</small></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Процедура РСЛ-массажа">
+        <img src="assets/rsl-procedure.jpg" alt="Процедура РСЛ-массажа">
+        <div class="floating-card">
+          <span class="mini-label">Главная метрика</span>
+          <strong>Цена оплатившего клиента</strong>
+          <span>Расход ÷ новые клиенты</span>
+        </div>
+        <span class="hero-index">01</span>
+      </div>
+    </section>
+
+    <section class="section plan-section" id="plan">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> Контрольный маршрут</p><h2>Что и когда проверять</h2></div>
+        <div class="progress-wrap" aria-live="polite">
+          <span id="progress-label">0 из 15 выполнено</span>
+          <div class="progress-track"><span id="progress-bar"></span></div>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <article class="phase phase-accent">
+          <div class="phase-meta"><span class="phase-number">01</span><span class="phase-time">Сразу после оплаты</span></div>
+          <h3>Убедиться, что всё работает</h3>
+          <p>Сначала техника. Статистику пока не оцениваем.</p>
+          <div class="checklist">
+            <label><input type="checkbox" data-task="status"><span>Кампания имеет статус <b>«Активна»</b></span></label>
+            <label><input type="checkbox" data-task="button"><span>Кнопка «Записаться» работает с телефона</span></label>
+            <label><input type="checkbox" data-task="telegram"><span>Telegram открывает нужный чат и подставляет сообщение</span></label>
+            <label><input type="checkbox" data-task="landing"><span>Страница <a href="https://aftluxe.ru/rsl-massazh" target="_blank" rel="noopener">aftluxe.ru/rsl-massazh ↗</a> открывается с телефона</span></label>
+            <label><input type="checkbox" data-task="alerts"><span>Уведомления Яндекс Бизнеса и Telegram проверены</span></label>
+          </div>
+        </article>
+
+        <article class="phase">
+          <div class="phase-meta"><span class="phase-number">02</span><span class="phase-time">Первые 7 дней</span></div>
+          <h3>Наблюдать, не мешая алгоритму</h3>
+          <p>Исправляем только технические ошибки, отклонения, цены и ссылки.</p>
+          <div class="checklist">
+            <label><input type="checkbox" data-task="views"><span>Проверены просмотры и переходы</span></label>
+            <label><input type="checkbox" data-task="targets"><span>Проверены целевые клиенты и действия</span></label>
+            <label><input type="checkbox" data-task="tg-clicks"><span>Сверены переходы в Telegram</span></label>
+            <label><input type="checkbox" data-task="real-leads"><span>Сверены реальные обращения и записи по данным Ирины</span></label>
+          </div>
+          <div class="warning"><strong>Не менять объявления каждый день.</strong> Алгоритму нужно время, чтобы накопить статистику.</div>
+        </article>
+
+        <article class="phase">
+          <div class="phase-meta"><span class="phase-number">03</span><span class="phase-time">Через 14 дней</span></div>
+          <h3>Провести первую оценку</h3>
+          <p>Смотрим всю воронку — от расхода до оплаченной процедуры.</p>
+          <div class="checklist">
+            <label><input type="checkbox" data-task="spend"><span>Зафиксирован расход</span></label>
+            <label><input type="checkbox" data-task="yandex-leads"><span>Посчитаны целевые клиенты Яндекса</span></label>
+            <label><input type="checkbox" data-task="messages"><span>Посчитаны сообщения в Telegram</span></label>
+            <label><input type="checkbox" data-task="bookings"><span>Посчитаны подтверждённые записи</span></label>
+            <label><input type="checkbox" data-task="paid"><span>Посчитаны пришедшие и оплатившие клиенты</span></label>
+          </div>
+        </article>
+
+        <article class="phase phase-dark">
+          <div class="phase-meta"><span class="phase-number">04</span><span class="phase-time">Постоянно</span></div>
+          <h3>Соблюдать ритм</h3>
+          <div class="schedule">
+            <div><strong>Раз в неделю</strong><span>Статус, рекомендации, расходы, действия и записи</span></div>
+            <div><strong>Раз в месяц</strong><span>Выгрузка в Excel и расчёт стоимости клиента</span></div>
+            <div><strong>При смене цены</strong><span>Обновить сайт, услуги, промо и объявления одновременно</span></div>
+          </div>
+          <label class="dark-check"><input type="checkbox" data-task="routine"><span>График контроля добавлен в календарь</span></label>
+        </article>
+      </div>
+    </section>
+
+    <section class="section metrics-section" id="metrics">
+      <div class="section-heading light-heading">
+        <div><p class="eyebrow"><span></span> Калькулятор</p><h2>Посчитайте цену результата</h2></div>
+        <p>Введите накопленные данные за один и тот же период. Пустые или нулевые показатели не участвуют в расчёте.</p>
+      </div>
+      <div class="calculator">
+        <div class="calc-inputs">
+          <label><span>Расход, ₽</span><input id="cost" type="number" min="0" step="100" inputmode="decimal" placeholder="25 000"></label>
+          <label><span>Целевые клиенты</span><input id="target-clients" type="number" min="0" step="1" inputmode="numeric" placeholder="40"></label>
+          <label><span>Обращения в Telegram</span><input id="telegram-leads" type="number" min="0" step="1" inputmode="numeric" placeholder="18"></label>
+          <label><span>Подтверждённые записи</span><input id="confirmed" type="number" min="0" step="1" inputmode="numeric" placeholder="10"></label>
+          <label><span>Пришли и оплатили</span><input id="paying" type="number" min="0" step="1" inputmode="numeric" placeholder="7"></label>
+        </div>
+        <div class="calc-results">
+          <div><span>Целевой клиент</span><strong id="result-target">—</strong><small>расход ÷ клиенты Яндекса</small></div>
+          <div><span>Обращение</span><strong id="result-lead">—</strong><small>расход ÷ сообщения</small></div>
+          <div><span>Запись</span><strong id="result-booking">—</strong><small>расход ÷ записи</small></div>
+          <div class="primary-result"><span>Оплативший клиент</span><strong id="result-paying">—</strong><small>главный показатель</small></div>
+        </div>
+      </div>
+      <blockquote>«Просмотры и клики — это сигналы. Продажа — это клиент, который пришёл и оплатил».</blockquote>
+    </section>
+
+    <section class="section tracking-section">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> Учёт обращений</p><h2>Минимум данных — максимум ясности</h2></div>
+        <p>Ирине достаточно одной строки на каждого клиента, чтобы реклама перестала быть набором догадок.</p>
+      </div>
+      <div class="table-card">
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Дата</th><th>Имя клиента</th><th>Источник</th><th>Записался</th><th>Пришёл</th><th>Сумма</th></tr></thead>
+            <tbody>
+              <tr><td>12.06</td><td>Анна</td><td><span class="source-pill">Яндекс РСЛ</span></td><td>Да</td><td>Да</td><td>4 500 ₽</td></tr>
+              <tr class="empty-row"><td>дд.мм</td><td>Имя</td><td>Яндекс РСЛ</td><td>Да / Нет</td><td>Да / Нет</td><td>—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="telegram-copy">
+          <div><span>Сообщение-маркер источника</span><p id="telegram-message">Здравствуйте! Хочу записаться на РСЛ-массаж на Серпуховской.</p></div>
+          <button id="copy-message" type="button">Копировать</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section diagnostics-section" id="diagnostics">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> Диагностика воронки</p><h2>Где искать проблему</h2></div>
+        <p>Найдите первый слабый переход — и проверяйте именно его, не перестраивая всю рекламу.</p>
+      </div>
+      <div class="diagnostic-grid">
+        <details open><summary><span>01</span><strong>Мало просмотров<br>и переходов</strong><i>+</i></summary><p>Проверьте статус кампании, модерацию, бюджет, виды деятельности и рекомендации Яндекса на вкладке «Обзор».</p></details>
+        <details><summary><span>02</span><strong>Переходы есть,<br>обращений мало</strong><i>+</i></summary><p>Проверьте кнопку Telegram, предложение, цены, фотографии, заполнение карточки и мобильную версию сайта.</p></details>
+        <details><summary><span>03</span><strong>Обращения есть,<br>записей мало</strong><i>+</i></summary><p>Проверьте скорость ответа, удобство свободного времени, объяснение процедуры и работу с возражениями.</p></details>
+        <details><summary><span>04</span><strong>Записи есть,<br>клиенты не приходят</strong><i>+</i></summary><p>Добавьте подтверждение записи и напоминание клиенту накануне или в день процедуры.</p></details>
+        <details><summary><span>05</span><strong>Действия есть,<br>клиентов не видно</strong><i>+</i></summary><p>Посмотрите расшифровку: маршрут, просмотр телефона, сайт или акция — полезные сигналы, но ещё не обращения.</p></details>
+      </div>
+    </section>
+
+    <section class="section dont-section">
+      <div class="dont-title"><span>!</span><div><p class="eyebrow">Стоп-лист</p><h2>Чего не делать</h2></div></div>
+      <div class="dont-grid">
+        <p><b>01</b> Не менять материалы из-за одного-двух дней без заявок.</p>
+        <p><b>02</b> Не оценивать результат только по просмотрам и кликам.</p>
+        <p><b>03</b> Не считать переход в Telegram полноценной записью.</p>
+        <p><b>04</b> Не увеличивать бюджет без цены оплатившего клиента.</p>
+        <p><b>05</b> Не обещать того, чего нет на сайте или не подтвердит администратор.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><img src="assets/rsl-logo.png" alt=""><strong>AFT LUXE</strong></div>
+    <p>Рабочая памятка · РСЛ-массаж на Серпуховской</p>
+    <a href="#top">Наверх ↑</a>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Скопировано</div>
+</body>
+</html>
